@@ -62,6 +62,52 @@
 
             #endregion
 
+            #region Task03
+
+            #region 3.1
+            //Console.WriteLine("--- Short Report --- ");
+            //PrintReport(catalog,p => Console.WriteLine($"{p.Name}-${p.Price}"));
+
+            //Console.WriteLine();
+            //Console.WriteLine("--- Detailed Report --- ");
+            //PrintReport(catalog, p => Console.WriteLine($"[{p.Category}]{p.Name} |  Price: ${p.Price} | Stock:{p.Stock}"));
+
+
+            #endregion
+
+            #region 3.2
+            //Console.WriteLine("--- Summary List --- ");
+            //List<string> li = TransformProducts(catalog, p => $"{p.Name}(${p.Price})");
+
+            //    foreach (var item in li)
+            //    {
+            //    Console.WriteLine(item);
+            //    }
+
+
+            //Console.WriteLine();
+            //Console.WriteLine("--- Price Labels --- ");
+            //    List<string> li02 = TransformProducts(catalog, p => p.Price > 100 ? $"{p.Name}:Expensive!" : $"{p.Name}:Affordable!");
+
+            //    foreach (var item in li02)
+            //    {
+            //        Console.WriteLine(item);
+            //    }
+
+
+            #endregion
+
+            #region 3.3
+
+            //List<Product> li = FilterProducts(catalog, p => p.Stock < 20);
+
+            //foreach (var item in li)
+            //{
+            //    Console.WriteLine($"[LOW STOCK] {item.Name}: only {item.Stock} left! ");
+            //}
+            #endregion
+
+            #endregion
 
         }
 
@@ -81,5 +127,58 @@
         //}
         #endregion
 
+        #region PrintReport Method
+
+        //public static void PrintReport(List<Product> products, Action<Product> foramt)
+        //{
+        //    foreach (Product product in products)
+        //    {
+        //        foramt(product);
+
+        //    }
+
+
+        //}
+
+        #endregion
+
+
+        #region TransformProducts method
+
+        //public static List<T> TransformProducts<T> (List<Product> products , Func<Product,T  > transformer)
+        //{
+
+        //    List<T> result = new();
+
+        //    foreach (Product product in products)
+        //    {
+        //        result.Add(transformer(product));
+
+        //    }
+        //    return result;
+        //}
+
+
+
+
+        #endregion
+
+        #region FilterProducts Method
+        //public static List<Product> FilterProducts(List<Product> products, Predicate<Product> filter)
+        //{
+        //    List<Product> result = new();
+        //    foreach (Product product in products)
+        //    {
+        //        if (filter(product))
+        //        {
+        //            result.Add(product);
+        //        }
+        //    }
+        //    return result;
+
+        }
+        #endregion
+
+
     }
-}
+
